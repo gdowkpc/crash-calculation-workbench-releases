@@ -1,27 +1,29 @@
 {
   "app": "Crash Calculation Workbench",
-  "version": "0.9.15",
   "channel": "stable",
-  "published_at": "2026-10-30T01:12:10Z",
+  "version": "0.9.16",
+  "published_at": "2026-12-14T23:30:56Z",
   "minimum_supported_version": "0.1.0",
-  "release_notes_summary": "Improved Vehicle Data layout for compact windows.",
+  "release_notes_summary": "Calculator corrections and removal of unverified pedestrian methods.",
   "notes": [
-    "Improved the Vehicle Data layout to fit compact windows by reducing outer margins and spacing.",
-    "Stable Windows x64 portable distribution.",
-    "Release asset: `CrashCalculationWorkbench-0.9.15-portable.zip`",
-    "SHA-256: `26156e29dea7cbeebef0aebab996ed3e7bbd0467ac3bb7152a9ebd918d356557`"
+    "Corrected input validation, unit handling and calculator review output. Improved braking, grade, timing, launch angle and momentum calculations.",
+    "Removed revised Happer/Toor, Limpert, Wood and legacy Searle range calculations pending independent verification. Review earlier results before reuse.",
+    "Super Ped retains Standard Searle, the Searle (New) comparison and external Appel estimates. Pedestrian projection speed alone does not establish vehicle impact speed.",
+    "Check the displayed crush coefficient units before entry. Convert inch-based energy coefficients to the required foot-pound basis only once.",
+    "Experimental off-axis calculations still require physical validation and are not qualified for casework use.",
+    "Known limitations include small differences between equivalent speed units in Test Skids and Critical Speed Yaw because their formulas use separately rounded constants. Near a unit boundary, formatted results may show 12 inches or 60 seconds. Check the decimal values."
   ],
-  "release_page_url": "https://github.com/gdowkpc/crash-calculation-workbench-releases/releases/tag/v0.9.15",
-  "build_label": "v0.9.15 | stable | release | source 20fc45e-dirty | 2026-10-30 01:08:08 UTC",
-  "build_commit": "20fc45e-dirty",
+  "release_page_url": "https://github.com/gdowkpc/crash-calculation-workbench-releases/releases/tag/v0.9.16",
+  "build_label": "v0.9.16 | stable | release | source e61e57a | 2026-12-14 23:25:00 UTC",
+  "build_commit": "e61e57a",
   "assets": [
     {
       "platform": "windows",
       "architecture": "x64",
-      "filename": "CrashCalculationWorkbench-0.9.15-portable.zip",
-      "browser_download_url": "https://github.com/gdowkpc/crash-calculation-workbench-releases/releases/download/v0.9.15/CrashCalculationWorkbench-0.9.15-portable.zip",
-      "size": 143227658,
-      "sha256": "26156e29dea7cbeebef0aebab996ed3e7bbd0467ac3bb7152a9ebd918d356557",
+      "filename": "CrashCalculationWorkbench-0.9.16-portable.zip",
+      "browser_download_url": "https://github.com/gdowkpc/crash-calculation-workbench-releases/releases/download/v0.9.16/CrashCalculationWorkbench-0.9.16-portable.zip",
+      "size": 143936463,
+      "sha256": "9dfb13fd568800ee672cd26ff455186a4049f3e1db552e5960c6232c21c15686",
       "artifact_type": "portable"
     }
   ]
