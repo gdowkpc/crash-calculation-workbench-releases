@@ -1,29 +1,28 @@
 {
   "app": "Crash Calculation Workbench",
   "channel": "stable",
-  "version": "0.9.16",
-  "published_at": "2026-12-14T23:30:56Z",
+  "version": "0.9.17",
+  "published_at": "2026-12-15T00:40:06Z",
   "minimum_supported_version": "0.1.0",
-  "release_notes_summary": "Calculator corrections and removal of unverified pedestrian methods.",
+  "release_notes_summary": "Consistent speed units in Test Skids and Critical Speed Yaw, plus time and length rounding corrections.",
   "notes": [
-    "Corrected input validation, unit handling and calculator review output. Improved braking, grade, timing, launch angle and momentum calculations.",
-    "Removed revised Happer/Toor, Limpert, Wood and legacy Searle range calculations pending independent verification. Review earlier results before reuse.",
-    "Super Ped retains Standard Searle, the Searle (New) comparison and external Appel estimates. Pedestrian projection speed alone does not establish vehicle impact speed.",
-    "Check the displayed crush coefficient units before entry. Convert inch-based energy coefficients to the required foot-pound basis only once.",
-    "Experimental off-axis calculations still require physical validation and are not qualified for casework use.",
-    "Known limitations include small differences between equivalent speed units in Test Skids and Critical Speed Yaw because their formulas use separately rounded constants. Near a unit boundary, formatted results may show 12 inches or 60 seconds. Check the decimal values."
+    "Test Skids now converts ft/s to mph before calculating the factor. At 40 ft, 44 ft/s and 30 mph both give 0.75.",
+    "Critical Speed Yaw converts the unrounded mph result to ft/s for single speeds and both endpoints of a range. Earlier versions used a separately rounded coefficient. The mph estimates are unchanged.",
+    "When comparing earlier work, expect small changes in Test Skids factors entered in ft/s and in yaw speeds shown in ft/s.",
+    "Rounded inches and seconds now carry into the next unit. Fractional minutes round only once. Whole-number displays preserve trailing zeros.",
+    "Experimental off-axis calculations still require physical validation and are not qualified for casework use."
   ],
-  "release_page_url": "https://github.com/gdowkpc/crash-calculation-workbench-releases/releases/tag/v0.9.16",
-  "build_label": "v0.9.16 | stable | release | source e61e57a | 2026-12-14 23:25:00 UTC",
-  "build_commit": "e61e57a",
+  "release_page_url": "https://github.com/gdowkpc/crash-calculation-workbench-releases/releases/tag/v0.9.17",
+  "build_label": "v0.9.17 | stable | release | source e5e44f5 | 2026-12-15 00:33:11 UTC",
+  "build_commit": "e5e44f5",
   "assets": [
     {
       "platform": "windows",
       "architecture": "x64",
-      "filename": "CrashCalculationWorkbench-0.9.16-portable.zip",
-      "browser_download_url": "https://github.com/gdowkpc/crash-calculation-workbench-releases/releases/download/v0.9.16/CrashCalculationWorkbench-0.9.16-portable.zip",
-      "size": 143936463,
-      "sha256": "9dfb13fd568800ee672cd26ff455186a4049f3e1db552e5960c6232c21c15686",
+      "filename": "CrashCalculationWorkbench-0.9.17-portable.zip",
+      "browser_download_url": "https://github.com/gdowkpc/crash-calculation-workbench-releases/releases/download/v0.9.17/CrashCalculationWorkbench-0.9.17-portable.zip",
+      "size": 143939147,
+      "sha256": "90e4b4fb68cbb5489848106143017f4e0ebbeb686519d11939228f504d8be25b",
       "artifact_type": "portable"
     }
   ]
