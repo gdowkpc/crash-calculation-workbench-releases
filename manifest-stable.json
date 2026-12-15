@@ -1,28 +1,28 @@
 {
   "app": "Crash Calculation Workbench",
   "channel": "stable",
-  "version": "0.9.17",
-  "published_at": "2026-12-15T00:40:06Z",
+  "version": "0.9.18",
+  "published_at": "2026-12-15T01:05:23Z",
   "minimum_supported_version": "0.1.0",
-  "release_notes_summary": "Consistent speed units in Test Skids and Critical Speed Yaw, plus time and length rounding corrections.",
+  "release_notes_summary": "Review prior crush energy and dependent delta-v results. This update corrects coefficient handling, video timing and evidence reporting.",
   "notes": [
-    "Test Skids now converts ft/s to mph before calculating the factor. At 40 ft, 44 ft/s and 30 mph both give 0.75.",
-    "Critical Speed Yaw converts the unrounded mph result to ft/s for single speeds and both endpoints of a range. Earlier versions used a separately rounded coefficient. The mph estimates are unchanged.",
-    "When comparing earlier work, expect small changes in Test Skids factors entered in ft/s and in yaw speeds shown in ft/s.",
-    "Rounded inches and seconds now carry into the next unit. Fractional minutes round only once. Whole-number displays preserve trailing zeros.",
+    "Important correction. Review earlier Constant-Depth and Per-Zone Crush Energy results and any dependent delta-v calculations before reuse. Entering conventional A (lb/in), B (lb/in\u00b2) and G (lb) directly in earlier versions could overstate energy in ft-lb by a factor of 12.",
+    "Check the original coefficient source and rerun with the matching units selected. Keep geometry in inches. Use one basis for all three coefficients. Do not divide preconverted results again or apply a blanket adjustment to delta-v.",
+    "Both energy pages now convert conventional in-lb to ft-lb once. The force helper identifies force per unit width. The crush delta-v estimate covers the approach phase only.",
+    "Improved video timing precision and GoPro review notes. SHA-256 strings are preserved during report formatting. Verify hashes in earlier reports against the original evidence files.",
     "Experimental off-axis calculations still require physical validation and are not qualified for casework use."
   ],
-  "release_page_url": "https://github.com/gdowkpc/crash-calculation-workbench-releases/releases/tag/v0.9.17",
-  "build_label": "v0.9.17 | stable | release | source e5e44f5 | 2026-12-15 00:33:11 UTC",
-  "build_commit": "e5e44f5",
+  "release_page_url": "https://github.com/gdowkpc/crash-calculation-workbench-releases/releases/tag/v0.9.18",
+  "build_label": "v0.9.18 | stable | release | source d338e16 | 2026-12-15 01:00:12 UTC",
+  "build_commit": "d338e16",
   "assets": [
     {
       "platform": "windows",
       "architecture": "x64",
-      "filename": "CrashCalculationWorkbench-0.9.17-portable.zip",
-      "browser_download_url": "https://github.com/gdowkpc/crash-calculation-workbench-releases/releases/download/v0.9.17/CrashCalculationWorkbench-0.9.17-portable.zip",
-      "size": 143939147,
-      "sha256": "90e4b4fb68cbb5489848106143017f4e0ebbeb686519d11939228f504d8be25b",
+      "filename": "CrashCalculationWorkbench-0.9.18-portable.zip",
+      "browser_download_url": "https://github.com/gdowkpc/crash-calculation-workbench-releases/releases/download/v0.9.18/CrashCalculationWorkbench-0.9.18-portable.zip",
+      "size": 143944210,
+      "sha256": "11c55240fb4b813a0bd97ae84b7ba16918983acfc5216f5c9943c6ffd6ec36b2",
       "artifact_type": "portable"
     }
   ]
